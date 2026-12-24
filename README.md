@@ -6,7 +6,7 @@ Portfolio profesional bilingüe (ES/EN) de Esteban Ariel Amaya, Senior Quality E
 - Casos técnicos de k0lmenIA, HumanMade, Littera, AquaJuy, IntiMap y Chuya Motor.
 - Capturas reales, demos disponibles, CV y contacto.
 
-**Portfolio online:** https://esteban-amaya-quality-engineer.choice-mouse-5536.chatgpt.site
+**Portfolio online:** https://esteban015.github.io/portfolio/
 
 ## Desarrollo local
 
